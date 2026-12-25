@@ -50,7 +50,7 @@ The `device_level_analysis.ipynb` notebook provides a step-by-step demonstration
 
 ## MATLAB: System-level reconstruction
 
-The MATLAB implementation demonstrates the reconstruction of a modified IEEE 39-bus system comprising five GFL and GFM IBRs.
+The MATLAB implementation demonstrates the reconstruction of a modified IEEE 39-bus system comprising five GFL and five GFM IBRs.
 
 The implementation includes:
 
