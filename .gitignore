@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python tests
+/Python/tests/
+
+# Generated outputs
+/outputs/
+
+# MATLAB temporary files
+*.asv
+
+# Test scenarios
+/data/IEEE 39 bus/scenarios/scenario1/vars_scenario1_test.mat
+/data/IEEE 39 bus/scenarios/scenario2/vars_scenario2_test.mat
+/data/IEEE 39 bus/scenarios/scenario1/dynmodel_test_scenario1.mat
+/data/IEEE 39 bus/scenarios/scenario2/dynmodel_test_scenario2.mat
